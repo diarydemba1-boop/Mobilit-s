@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Maplibre</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html>
+<head>
+<meta charset='utf-8' />
+<title>MapboxGL</title>
+  
+
+ <script src="https://unpkg.com/maplibre-gl@^5.16.0/dist/maplibre-gl.js"></script>
+  
+<link href="https://unpkg.com/maplibre-gl@^5.16.0/dist/maplibre-gl.css" rel="stylesheet" />
+  
+  <script src="https://unpkg.com/pmtiles@3.0.6/dist/pmtiles.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" ></script>
+  
+</head>
+<body>
+<div id='map'></div>
+
+  
+  <div class='menu'>
+    <div class='menu_overlay'>
+
+<hr>
+   <fieldset>
+   <label class="categoryLabel">Données mobilités</label>
+   
+     <div>
+      <input type="checkbox" id="lignesmetrosCB" value="lignesmetros" onchange="switchlayer('lignesmetros')" checked/>
+                <label for="lignesmetrosCB">lignesmetros</label>
+            </div>
+ 
+      <div>
+                <input type="checkbox" id="vlsCB" value="vls" onchange="switchlayer('vls')" checked/>
+                <label for="vlsCB">VLS</label>
+            </div>
+     
+     
+            <div>
+                <input type="checkbox" id="ParcrelaisCB" value="Parcrelais" onchange="switchlayer('Parcrelais')" checked/>
+                <label for="ParcrelaisCB">Parc relais</label>
+            </div>
+     
+        </fieldset>
+      
+      <hr>
+      
+        <fieldset>
+            <label class="categoryLabel">Données d'urbanisme</label>
+            <div>
+                <input type="checkbox" id="PLUCB" value="PLU" onchange="switchlayer('PLU')" />
+                <label for="ProprietesCB">PLU</label>
+            </div>
+            <div>
+                <input type="checkbox" id="CadastreCB" value="Cadastre" onchange="switchlayer('Cadastre')" />
+                <label for="CadastreCB">Cadastre</label>
+            </div>
+        </fieldset>
+        <hr>
+        <fieldset>
+            <label class="categoryLabel">Autres</label>
+            <div>
+                <input type="checkbox" id="batimentsCB" value="batiments" onchange="switchlayer('batiments')" />
+                <label for="batimentsCB">Batiments</label>
+            </div>
+          <div>
+                <input type="checkbox" id="vegetationCB" value="vegetation" onchange="switchlayer('vegetation')" />
+                <label for="batimentsCB">Végétation</label>
+            </div>
+          
+          
+        </fieldset>
+    </div>
+</div>
+
+</div>
+  
+  
+  
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
